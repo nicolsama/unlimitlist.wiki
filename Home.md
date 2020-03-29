@@ -16,7 +16,8 @@
 
 ## Tables
 
-    Users
+###     Users
+
 
     column name         | data type | details 
     -----------------------------------------------------------
@@ -32,7 +33,7 @@
         -- index on email, unique true
         -- index on session_token, unique true
 
-    Nodes
+###     Nodes
     column name     | data type | details 
     -----------------------------------------------------------
     id              | integer   | not null, primary key
@@ -48,7 +49,7 @@
         -- parent_node_id references nodes (self referential)
         -- child_node_id references nodes (self referential)
     
-    Tags
+###     Tags
     column name     | data type | details 
     -----------------------------------------------------------
     id              | integer   | not null, primary key
