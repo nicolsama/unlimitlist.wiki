@@ -32,20 +32,20 @@
 * index on session_token, unique true
 
 ###     Nodes
-    column name     | data type | details 
-    -----------------------------------------------------------
-    id              | integer   | not null, primary key
-    body            | string    | not null
-    author_id       | integer   | not null, indexed, foreign key
-    created_at      | datetime  | not null
-    updated_at      | datetime  | not null
-    parent_node_id  | integer   | indexed, foreign key
-    child_node_id   | integer   | indexed, foreign key
+|column name     | data type | details |
+| ---------------|-----------|------------------------------|
+|id              | integer   | not null, primary key|
+|body            | string    | not null|
+|author_id       | integer   | not null, indexed, foreign key|
+|created_at      | datetime  | not null|
+|updated_at      | datetime  | not null|
+|parent_node_id  | integer   | indexed, foreign key|
+|child_node_id   | integer   | indexed, foreign key|
 
-        -- author_id references users
-        -- index on author id
-        -- parent_node_id references nodes (self referential)
-        -- child_node_id references nodes (self referential)
+* author_id references users
+* index on author id
+* parent_node_id references nodes (self referential)
+* child_node_id references nodes (self referential)
     
 ###     Tags
     column name     | data type | details 
