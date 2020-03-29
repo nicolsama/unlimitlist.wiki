@@ -1,5 +1,3 @@
-# FullStack Schema
-
 ## Name Ideas
 * Unlimitlist
 * Infi-note
