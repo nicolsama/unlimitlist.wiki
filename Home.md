@@ -1,6 +1,11 @@
-FullStack Schema
+# FullStack Schema
 
-Tables: 
+## MVP features: 
+1. 
+
+
+
+## Tables: 
 
     Users
 
