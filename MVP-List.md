@@ -4,7 +4,7 @@
 ### 2. Account Creation, Login, Demos
 * Users can sign up, sign in, and log out. 
 * Users can sign into a demo account to try out the app. 
-* Users can use certain features without logging in (creating node item on lists). 
+* Users can't use certain features without logging in (creating node item on lists). 
 ### 3. Node Lists
 * Logged in users can **create** and **edit** node items, and **add child nodes** to nodes items.
 * Users can **view and edit** their own **node items**, as well as **nodes shared by other users**. 
