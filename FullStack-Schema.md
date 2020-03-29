@@ -27,6 +27,7 @@
 | session_token | string | not null, indexed, unique |
 | created_at | datetime | not null |
 | updated_at | datetime  | not null |
+
 * index on username, unique true
 * index on email, unique true
 * index on session_token, unique true
@@ -48,14 +49,14 @@
 * child_node_id references nodes (self referential)
     
 ###     Tags
-    column name     | data type | details 
-    -----------------------------------------------------------
-    id              | integer   | not null, primary key
-    tag             | string    | not null
-    node_id         | integer   | not null, indexed, foreign key
-    created_at      | datetime  | not null
-    updated_at      | datetime  | not null
+|column name     | data type | details |
+|----------------|-----------|------------------------------|
+|id              | integer   | not null, primary key|
+|tag             | string    | not null|
+|node_id         | integer   | not null, indexed, foreign key|
+|created_at      | datetime  | not null|
+|updated_at      | datetime  | not null|
 
-        -- node_id references nodes
-        -- user_id references users
-        -- index on :node_id
+* node_id references nodes
+* user_id references users
+* index on :node_id
