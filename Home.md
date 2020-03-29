@@ -45,10 +45,9 @@
     id              | integer   | not null, primary key
     tag             | string    | not null
     node_id         | integer   | not null, indexed, foreign key
-    user_id         | integer   | not null, indexed, foreign key
     created_at      | datetime  | not null
     updated_at      | datetime  | not null
 
         -- node_id references nodes
         -- user_id references users
-        -- index on [:node_id, :user_id], unique: true
+        -- index on :node_id
