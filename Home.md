@@ -1,5 +1,11 @@
 # FullStack Schema
 
+## Name Ideas
+* Unlimitlist
+* Infi-note
+* Fractalist
+* Boundless
+
 ## MVP features: 
 1. Users can create and edit node lists, and add child nodes lists. 
 2. Users can view and edit their own node lists, as well as node lists shared by other users. 
