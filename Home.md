@@ -1,1 +1,5 @@
-Welcome to the full-stack wiki!
+# Contents
+## Name Ideas
+## MVP List
+## Schema
+
