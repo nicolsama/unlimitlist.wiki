@@ -1,8 +1,3 @@
-## Name Ideas
-* Unlimitlist
-* Infi-note
-* Fractalist
-* Boundless
 
 ## MVP features
 1. Users can create and edit node items, and add child nodes to nodes items. 
