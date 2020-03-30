@@ -1,4 +1,4 @@
 * **Unlimitlist**
-* **Infi-note**
+* **Infinote**
 * **Fractalist**
 * **Boundless**
