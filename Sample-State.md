@@ -1,53 +1,84 @@
-
 ```javascript
 {
-    entities: {
+    entities : {
         
-        nodes: {
-            1: {
-                id: 1,
-                body: "art supplies to buy",
-                authorId: 14, 
-                parentNode: null
+        nodes : {
+            3: {
+                id: 3,
+                body: "art supplies to #buy",
+                authorId: 14,
+                parentNodes: null, 
             }, 
             
-            2: {
-                id: 2,
-                body: "pump bike tires", 
+            4: {
+                id: 4,
+                body: "pump #bike tires", 
                 authorId: 14,
-                parentNode: null
-            }, 
+                parentNodeId: null
+            },
 
+            5: {
+                id: 5,
+                body: "oil paints",
+                authorId: 14,
+                parentNodeId: 3, 
+            }, 
+            
             6: {
-                id: 1,
-                body: "data sources for paper",
-                authorId: 15,
-                parentNode: null
+                id: 6,
+                body: "gamsol",
+                authorId: 14,
+                parentNodeId: 3, 
             }, 
 
+            7: {
+                id: 7,
+                body: "stretcher bars",
+                authorId: 14,
+                parentNodeId: 3, 
+            }, 
+
+            8: {
+                id: 8,
+                body: "cerulean tube",
+                authorId: 14,
+                parentNodeId: 5, 
+            }, 
+            
+            9: {
+                id: 9,
+                body: "food to #buy",
+                authorId: 14,
+                parentNodeId: null, 
+            } 
 
         },
 
-
-        users: {
+        user : {
             14: {
                 id: 14, 
                 username: "nicolsama"
-                authoredNodes: [1,2,3,4,5,]
-            }, 
-            15: {
-                id: 15, 
-                username: "keithonbomb"
-                authoredNodes: [ 7,8,9,10,]
+            }
+
+        tags: {
+            1: {
+                id: 1, 
+                tag: "#buy", 
+                node_ids: [ 3, 9 ] 
+            },
+            2: {
+                id: 2, 
+                tag: "#bike", 
+                node_ids: [ 4 ] 
             }
         }
     },
 
-    ui: {
+    ui : {
         loading : true/false,
     },
 
-    session: {
+    session : {
       currentUserId : 14,
     },
 
