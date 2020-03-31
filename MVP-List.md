@@ -6,7 +6,7 @@
 * Users can sign into a demo account to try out the app. 
 * Users can't use certain features without logging in (creating node item on lists). 
 ### 3. Node Lists
-* Logged in users can **create** and **edit** node items, and **add child nodes** to nodes items.
+* Logged in users can **create, edit and delete** node items, and **add child nodes** to nodes items.
 * Users can **view and edit** their own **node items**, as well as **nodes shared by other users**. 
 * Users can **toggle** node items open and close to **see child nodes**. 
 * Users can **marks node items as complete**, and toggle option to view completed nodes in their node lists.
