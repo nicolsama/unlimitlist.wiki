@@ -7,25 +7,22 @@
             1: {
                 id: 1,
                 body: "art supplies to buy",
-                authorId: 14,
-                childNodes: [ 3, 4, 5, ], 
-                parentNodes: null
+                authorId: 14, 
+                parentNode: null
             }, 
             
             2: {
                 id: 2,
                 body: "pump bike tires", 
                 authorId: 14,
-                childNodes: null,
-                parentNodes: null
+                parentNode: null
             }, 
 
             6: {
                 id: 1,
                 body: "data sources for paper",
                 authorId: 15,
-                childNodes: [ 7, 8, 9, 10 ], 
-                parentNodes: null
+                parentNode: null
             }, 
 
 
