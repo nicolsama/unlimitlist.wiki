@@ -57,7 +57,8 @@
         users: {
             14: {
                 id: 14, 
-                username: "nicolsama"
+                username: "nicolsama", 
+authoredNodes: [3, 4, 5, 6, 7, 8, 9]
             }
 
         tags: {
