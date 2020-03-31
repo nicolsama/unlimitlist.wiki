@@ -1,8 +1,8 @@
 ```javascript
 {
-    entities : {
+    entities: {
         
-        nodes : {
+        nodes: {
             3: {
                 id: 3,
                 body: "art supplies to #buy",
@@ -54,7 +54,7 @@
 
         },
 
-        user : {
+        users: {
             14: {
                 id: 14, 
                 username: "nicolsama"
