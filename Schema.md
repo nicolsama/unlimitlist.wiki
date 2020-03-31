@@ -21,7 +21,7 @@
 | ---------------|-----------|------------------------------|
 |id              | integer   | not null, primary key|
 |body            | string    | not null|
-|completed| boolean | default false, not null|
+|completed| boolean | not null|
 |author_id       | integer   | not null, indexed, foreign key|
 |created_at      | datetime  | not null|
 |updated_at      | datetime  | not null|
