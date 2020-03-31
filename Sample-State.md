@@ -1,9 +1,9 @@
 
 ```javascript
 {
-    entities : {
+    entities: {
         
-        nodes : {
+        nodes: {
             1: {
                 id: 1,
                 body: "art supplies to buy",
@@ -29,7 +29,7 @@
         },
 
 
-        users : {
+        users: {
             14: {
                 id: 14, 
                 username: "nicolsama"
@@ -43,11 +43,11 @@
         }
     },
 
-    ui : {
+    ui: {
         loading : true/false,
     },
 
-    session : {
+    session: {
       currentUserId : 14,
     },
 
