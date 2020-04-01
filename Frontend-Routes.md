@@ -1,6 +1,7 @@
 ## Not Logged In 
 
 * `/`
+
     + `LoginForm`
     + `Testimonial Grid`
     + `Footer`
@@ -8,19 +9,30 @@
 ## Logged In
 
 * `/`
+
     + `Sidebar`
+
       + `TopLevelNodeUl`
+        + `TLNodeLi`
+
     + `NodeIndex`
-      + `SearchNav`
+
         + `NodePagination`
-        + `ShowCompletedToggle` / `SearchBar` / `SettingsToggle`
+        + `SearchNav`
+          + `ShowCompletedToggle` / `SearchBar` / `SettingsToggle`
+
         + `NodeIndexUl`
-          + `NodeListItem`
+          + `NodeLi`
 
 * `/:nodeId`
+
+    + `Sidebar`
+      + `TopLevelNodeUl`
+        + `TLNodeLi`
+
     + `NodeShow`
     + `NodeIndex` (child nodes for `:nodeId`)
-      + `NodeListItem`
+      + `NodeLi`
 
 ### Other
 
