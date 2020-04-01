@@ -12,6 +12,7 @@
       + `TopLevelNodeUl`
     + `NodeIndex`
       + `SearchNav`
+        + `NodePagination`
         + `ShowCompletedToggle` / `SearchBar` / `SettingsToggle`
 
 * `/:nodeId`
