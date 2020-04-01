@@ -15,10 +15,12 @@
         + `NodePagination`
         + `ShowCompletedToggle` / `SearchBar` / `SettingsToggle`
         + `NodeIndexUl`
+          + `NodeListItem`
 
 * `/:nodeId`
     + `NodeShow`
     + `NodeIndex` (child nodes for `:nodeId`)
+      + `NodeListItem`
 
 * `/:nodeId + (tagId=???)` 
     + (not a route but noted: request for tag content in the params, same components show as above)
