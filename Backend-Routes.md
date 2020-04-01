@@ -2,7 +2,6 @@
 * `GET /staticPagesController#Root`
 
 **`users`**
-* `GET /api/users`
 * `POST /api/users` - sign up
 
 **`session`**
