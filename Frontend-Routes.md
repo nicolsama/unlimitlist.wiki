@@ -1,11 +1,11 @@
-### Not logged in: 
+## Not Logged In 
 
 * `/`
     + `LoginForm`
     + `Testimonial Grid`
     + `Footer`
 
-### Logged in: 
+## Logged In
 
 * `/`
     + `Sidebar`
@@ -21,6 +21,8 @@
     + `NodeShow`
     + `NodeIndex` (child nodes for `:nodeId`)
       + `NodeListItem`
+
+### Other
 
 * `/:nodeId + (tagId=???)` 
     + (not a route but noted: request for tag content in the params, same components show as above)
