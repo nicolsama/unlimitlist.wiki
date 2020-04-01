@@ -26,7 +26,6 @@
 
 * `/:nodeId + (tagId=???)` 
     + (not a route, but noted: request for tag content in the params, same components showing as `/:nodeId`)
-    + `NodeShow` (filtered) 
-    + `NodeIndex` (child nodes for `nodeId` filtered)
+
 
 
