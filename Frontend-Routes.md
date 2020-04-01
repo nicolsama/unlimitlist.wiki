@@ -14,6 +14,7 @@
       + `SearchNav`
         + `NodePagination`
         + `ShowCompletedToggle` / `SearchBar` / `SettingsToggle`
+        + `NodeIndexUl`
 
 * `/:nodeId`
     + `NodeShow`
