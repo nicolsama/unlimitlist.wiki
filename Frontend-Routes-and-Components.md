@@ -31,10 +31,6 @@
     + `NodeIndex` (child nodes for `:nodeId`)
       + `NodeLi`
 
-### Other
-
-* `/:nodeId + (tagId=???)` 
-    + (not a route, but noted: request for tag content in the params, same components showing as `/:nodeId`)
 
 
 
