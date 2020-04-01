@@ -3,11 +3,11 @@
 
 **`users`**
 * `GET /api/users`
-* `POST /api/users` - Sign Up
+* `POST /api/users` - sign up
 
 **`session`**
-* `POST /api/session` - Login
-* `DELETE /api/session` - Logout
+* `POST /api/session` - login
+* `DELETE /api/session` - logout
 
 **`nodes`**
 * `GET /api/nodes` - return relevant nodes
