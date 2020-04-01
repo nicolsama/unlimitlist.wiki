@@ -9,6 +9,7 @@
 
 * `/`
     + `Sidebar`
+      + `TopLevelNodeUl`
     + `NodeIndex`
 
 * `/:nodeId`
