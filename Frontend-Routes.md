@@ -11,6 +11,8 @@
     + `Sidebar`
       + `TopLevelNodeUl`
     + `NodeIndex`
+      + `SearchNav`
+        + `ShowCompletedToggle` / `SearchBar` / `SettingsToggle`
 
 * `/:nodeId`
     + `NodeShow`
