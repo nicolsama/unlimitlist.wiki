@@ -7,9 +7,11 @@
 * Users can't use certain features without logging in (creating node item on lists). 
 ### 3. Node Lists (4/9 - 4/12)
 * Logged in users can **create, edit and delete** node items, and **add child nodes** to nodes items.
-* Users can **view and edit** their own **node items**, as well as **nodes shared by other users**. 
+* Users can **view and edit node items**.
 * Users can **toggle** node items open and close to **see child nodes**. 
 * Users can **marks node items as complete**, and toggle option to view completed nodes in their node lists.
+### 4. Sharing Nodes
+* Users can ** share nodes with other users**. 
 ### 4. Tagging / Search Tags (4/13 - 4/15)
 * Users can search for tags (or click a tag) within their nodes to **see a filtered outline of tags in relevant nodes**. 
 ### 5. Customization (4/16)
