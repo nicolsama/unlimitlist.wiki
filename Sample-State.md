@@ -66,7 +66,7 @@
                 id: 14, 
                 email: "nicole@email.com", 
                 authoredNodeIds: [3, 4, 5, 6, 7, 8, 9], 
-                authoredRootNodeIds: [3]
+                authoredRootNodeIds: [3, 4, 9]
             }
 
         tags: {
