@@ -9,7 +9,7 @@
 * Users can **view and edit node items**, and view nodes on their **show page**.
 * Users can **toggle** node items open and close to **see child nodes**. 
 * Users can **marks node items as complete**, and toggle option to view completed nodes in their node lists.
-### 4. Tagging / Search Tags (4/14 - 4/17 | 2.5 day)
+### 4. Tagging / Search Tags (4/14 - 4/17 | 2.5 days)
 * Users can **create** and **delete** tags.
 * Users can search for tags (or click a tag) within their nodes to **see a filtered outline of tags in relevant nodes**.
 ### 5. Production README (4/17 | .5 day)
