@@ -14,9 +14,9 @@
 * Users can search for tags (or click a tag) within their nodes to **see a filtered outline of tags in relevant nodes**.
 ### 5. Production README (4/17 | .5 day)
 ## BONUS FEATURES!
-### 6. Sharing Nodes (4/12 - 4/13)
+### 6. Sharing Nodes
 * Users can **share nodes with other users**. 
-### 7. Customization (4/16)
+### 7. Customization
 * Users can **toggle the app theme** between dark mode and light mode. 
 * Users can **increase or decrease font size** based on their preference. 
 
