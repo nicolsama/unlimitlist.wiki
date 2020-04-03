@@ -12,7 +12,7 @@
 ### 4. Tagging / Search Tags (4/13 - 4/15 | 2 days)
 * Users can **create** and **delete** tags.
 * Users can search for tags (or click a tag) within their nodes to **see a filtered outline of tags in relevant nodes**.
-### 5. Starring Nodes (4/15 - 4/16 | 1.5 day)
+### 5. Starring Nodes (4/15 - 4/16 | 1.5 days)
 * Users can **star nodes**.
 * Nodes that are starred will appear in the sidebar for extra accessibility.  
 ### 6. Production README (4/17 | .5 day)
