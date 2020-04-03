@@ -7,7 +7,8 @@
                 id: 3,
                 body: "art supplies to #buy",
                 authorId: 14,
-                parentNodes: null, 
+                parentNodeId: null,
+                childNodeIds: [5, 6, 7, 8] 
             }, 
             
             4: {
@@ -15,6 +16,7 @@
                 body: "pump #bike tires", 
                 authorId: 14,
                 parentNodeId: null
+                childNodeIds: [] 
             },
 
             5: {
@@ -22,6 +24,7 @@
                 body: "oil paints",
                 authorId: 14,
                 parentNodeId: 3, 
+                childNodeIds: [] 
             }, 
             
             6: {
@@ -29,6 +32,7 @@
                 body: "gamsol",
                 authorId: 14,
                 parentNodeId: 3, 
+                childNodeIds: [] 
             }, 
 
             7: {
@@ -36,6 +40,7 @@
                 body: "stretcher bars",
                 authorId: 14,
                 parentNodeId: 3, 
+                childNodeIds: [] 
             }, 
 
             8: {
@@ -43,6 +48,7 @@
                 body: "cerulean tube",
                 authorId: 14,
                 parentNodeId: 5, 
+                childNodeIds: [] 
             }, 
             
             9: {
@@ -50,6 +56,7 @@
                 body: "food to #buy",
                 authorId: 14,
                 parentNodeId: null, 
+                childNodeIds: [] 
             } 
 
         },
@@ -57,7 +64,7 @@
         users: {
             14: {
                 id: 14, 
-                username: "nicolsama", 
+                email: "nicole@email.com", 
                 authoredNodes: [3, 4, 5, 6, 7, 8, 9]
             }
 
