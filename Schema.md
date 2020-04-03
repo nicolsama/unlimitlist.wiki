@@ -43,14 +43,14 @@
 
 * node_id references nodes
 * user_id references users
-* index on :node_id
+* index on :user_id, :node_id
 
 ###     Stars
 |column name     | data type | details |
 |----------------|-----------|------------------------------|
 |id              | integer   | not null, primary key|
 |node_id         | integer   | not null, indexed, foreign key|
-|user_id | integer | not null, indexed, indexed, foreign key |
+|user_id | integer | not null, indexed, foreign key |
 |created_at      | datetime  | not null|
 |updated_at      | datetime  | not null|
 
