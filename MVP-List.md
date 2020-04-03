@@ -12,7 +12,7 @@
 * Users can **marks node items as complete**, and toggle option to view completed nodes in their node lists.
 ### 4. Tagging / Search Tags (4/14 - 4/15)
 * Users can search for tags (or click a tag) within their nodes to **see a filtered outline of tags in relevant nodes**.
-###BONUS
+### BONUS
 ### 5. Sharing Nodes (4/12 - 4/13)
 * Users can **share nodes with other users**. 
 ### 6. Customization (4/16)
