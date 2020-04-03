@@ -10,12 +10,13 @@
 * Users can **view and edit node items**.
 * Users can **toggle** node items open and close to **see child nodes**. 
 * Users can **marks node items as complete**, and toggle option to view completed nodes in their node lists.
-### 4. Sharing Nodes (4/12 - 4/13)
-* Users can **share nodes with other users**. 
 ### 4. Tagging / Search Tags (4/14 - 4/15)
-* Users can search for tags (or click a tag) within their nodes to **see a filtered outline of tags in relevant nodes**. 
-### 5. Customization (4/16)
+* Users can search for tags (or click a tag) within their nodes to **see a filtered outline of tags in relevant nodes**.
+####BONUS: 
+### 5. Sharing Nodes (4/12 - 4/13)
+* Users can **share nodes with other users**. 
+### 6. Customization (4/16)
 * Users can **toggle the app theme** between dark mode and light mode. 
 * Users can **increase or decrease font size** based on their preference. 
-### 6. Production README (4/17)
+### 7. Production README (4/17)
 
