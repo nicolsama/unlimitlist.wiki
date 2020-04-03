@@ -5,7 +5,6 @@
 | column name | data type | details | 
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
-| username | string | not null, indexed, unique |
 | email | string | not null, indexed, unique |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
@@ -17,11 +16,12 @@
 * index on session_token, unique true
 
 ###     Nodes
-|column name     | data type | details |
+|column name     | data type | details | 
 | ---------------|-----------|------------------------------|
 |id              | integer   | not null, primary key|
 |body            | string    | not null|
-|completed| boolean | not null|
+| ord | integer | not null |
+|completed| boolean | not null, default: false|
 |author_id       | integer   | not null, indexed, foreign key|
 |created_at      | datetime  | not null|
 |updated_at      | datetime  | not null|
@@ -37,6 +37,7 @@
 |id              | integer   | not null, primary key|
 |tag             | string    | not null|
 |node_id         | integer   | not null, indexed, foreign key|
+|user_id | integer | not null, indexed, foreign key |
 |created_at      | datetime  | not null|
 |updated_at      | datetime  | not null|
 
