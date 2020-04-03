@@ -1,4 +1,4 @@
-##CORE FEATURES
+## CORE FEATURES
 ### 1. Hosting on Heroku (4/6 - | 1 day)
 ### 2. Account Creation, Login, Demos (4/7 - 4/8 | 2 days )
 * Users can sign up, sign in, and log out. 
@@ -13,7 +13,7 @@
 * Users can **create** and **delete** tags.
 * Users can search for tags (or click a tag) within their nodes to **see a filtered outline of tags in relevant nodes**.
 ### 5. Production README (4/17 | .5 day)
-##BONUS FEATURES!
+## BONUS FEATURES!
 ### 6. Sharing Nodes (4/12 - 4/13)
 * Users can **share nodes with other users**. 
 ### 7. Customization (4/16)
