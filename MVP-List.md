@@ -13,7 +13,7 @@
 * Users can **create** and **delete** tags.
 * Users can search for tags (or click a tag) within their nodes to **see a filtered outline of tags in relevant nodes**.
 ### 5. Production README (4/17 | .5 day)
-## BONUS FEATURES!
+## BONUS!
 ### 6. Sharing Nodes
 * Users can **share nodes with other users**. 
 ### 7. Starring Nodes
