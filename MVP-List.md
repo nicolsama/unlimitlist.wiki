@@ -1,4 +1,4 @@
-## CORE FEATURES
+## Core Features
 ### 1. Hosting on Heroku (4/6 - | 1 day)
 ### 2. Account Creation, Login, Demos (4/7 - 4/8 | 2 days )
 * Users can sign up, sign in, and log out. 
@@ -16,7 +16,7 @@
 * Users can **star nodes**.
 * Nodes that are starred will appear in the sidebar for extra accessibility.  
 ### 6. Production README (4/17 | .5 day)
-## BONUS!
+## Bonus!
 ### 7. Sharing Nodes
 * Users can **share nodes with other users**. 
 ### 8. Customization
