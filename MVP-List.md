@@ -16,7 +16,10 @@
 ## BONUS FEATURES!
 ### 6. Sharing Nodes
 * Users can **share nodes with other users**. 
-### 7. Customization
+### 7. Starring Nodes
+* Users can **star nodes**.
+* Nodes that are starred will appear in the sidebar for extra accessibility.  
+### 8. Customization
 * Users can **toggle the app theme** between dark mode and light mode. 
 * Users can **increase or decrease font size** based on their preference. 
 
