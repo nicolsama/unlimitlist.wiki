@@ -4,7 +4,7 @@
 * Users can sign up, sign in, and log out. 
 * Users can sign into a demo account to try out the app. 
 * Users can't use certain features without logging in (creating node item on lists). 
-### 3. Node Lists (4/9 - 4/10 | 2 days)
+### 3. Node Lists (4/9 - 4/13 | 3 days)
 * Logged in users can **create, edit and delete** node items, and **add child nodes** to nodes items.
 * Users can **view and edit node items**, and view nodes on their **show page**.
 * Users can **toggle** node items open and close to **see child nodes**. 
