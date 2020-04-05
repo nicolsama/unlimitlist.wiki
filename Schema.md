@@ -45,15 +45,16 @@
 * user_id references users
 * index on :user_id, :node_id
 
-###     Stars
+###     Shares
 |column name     | data type | details |
 |----------------|-----------|------------------------------|
 |id              | integer   | not null, primary key|
 |node_id         | integer   | not null, indexed, foreign key|
-|user_id | integer | not null, indexed, foreign key |
+|shared_from_user_id | integer | not null, indexed, foreign key |
+|shared_to_user_id | integer | not null, indexed, foreign key |
 |created_at      | datetime  | not null|
 |updated_at      | datetime  | not null|
 
 * node_id references nodes
-* user_id references users
+* shared_from_user_id, shared_to_user_id references users
 * index on :user_id, :node_id
