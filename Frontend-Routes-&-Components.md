@@ -27,10 +27,6 @@
       + `TopLevelNodeUl`
         + `TLNodeLi`
 
-    + `NodeShow`
-    + `NodeIndex` (child nodes for `:nodeId`)
-      + `NodeLi`
-
 
 
 
