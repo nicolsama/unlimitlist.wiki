@@ -56,5 +56,5 @@
 |updated_at      | datetime  | not null|
 
 * node_id references nodes
-* shared_from_user_id, shared_to_user_id references users
+* :shared_from_user_id, :shared_to_user_id references users
 * index on :user_id, :node_id
